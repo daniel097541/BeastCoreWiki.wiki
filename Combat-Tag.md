@@ -1,5 +1,3 @@
-# Combat tag
-This plugin has its own combat tag, a must have for every pvp server!
 
 # Command
 * /CT: `Shows the time left in combat` 
