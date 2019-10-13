@@ -1,6 +1,11 @@
 # Combat tag
 This plugin has its own combat tag, a must have for every pvp server!
 
+
+# Command
+The main command for the feature is `/ct`
+
+
 # Configuration
 ``` yaml
 Combat-Tag:
