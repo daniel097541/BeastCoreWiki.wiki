@@ -7,6 +7,7 @@ This plugin has its own combat tag, a must have for every pvp server!
 
 # Permissions
 * Command permission: `bfc.combat`
+* Gui command permission: `bfc.gui.combat`
 * Bypass permission: `btf.combat.bypass`
 
 # Features
