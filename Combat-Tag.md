@@ -1,10 +1,18 @@
 # Combat tag
 This plugin has its own combat tag, a must have for every pvp server!
 
-
 # Command
-The main command for the feature is `/ct`
+* /CT: `Shows the time left in combat` 
+* /CT menu: `Shows the configuration GUI (just for admins)`
 
+# Features
+* Cancel fly: `You can prevent players from flying in combat`
+* Restart on enderpearl: `Restart combat whenever a player throws an enderpearl!`
+* White/Blacklist commands: `Disable any command that you want with this feature!`
+* Disable teleports: `Disable any kind of teletransportation when players are in combat!`
+* No-PVP zones: `Shows a barrier in worldguard and factions no-pvp zones so players wont be able to come back to safety after starting a combat!`
+* Combat NPCS: `Whenever a player disconnects, you can choose to instant kill him or to give him a second chance, so a NPC will spawn in his location and he will be able to log-in again!`
+* Configuration GUI: `You can configure all the settings above in a custom gui, just perform the command: /ct gui`
 
 # Configuration
 ``` yaml
