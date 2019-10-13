@@ -5,6 +5,10 @@ This plugin has its own combat tag, a must have for every pvp server!
 * /CT: `Shows the time left in combat` 
 * /CT menu: `Shows the configuration GUI (just for admins)`
 
+# Permissions
+* Command permission: `bfc.combat`
+* Bypass permission: `btf.combat.bypass`
+
 # Features
 * Cancel fly: `You can prevent players from flying in combat`
 * Restart on enderpearl: `Restart combat whenever a player throws an enderpearl!`
