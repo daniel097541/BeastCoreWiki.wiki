@@ -8,7 +8,14 @@ Whenever a player opens printer mode, his gamemode will be changed to creative (
 * Inventory save: `saves the inventory of the player just before entering printer, in printer he wont have access to his survival inventory! He will get back his items when he turns off printer mode!`
 * Shop GUI Plus prices: `You can hook into shop gui plus prices!`
 * Essentials prices: `You can hook into essentials prices!`
-
+* No Fall damage: `Disables fall damage for a configurable amount of time`
+* No inventories: `Prevents players from opening inventories while they are in printer mode!`
+* Command blacklist: `Block any command you want!`
+* No item pickup: `Disables item pickup for players in printer!`
+* No item throw: `Disables item throw for players in printer!`
+* No teleport: `Blocks any teleport for players in printer!`
+* No block break: `Player will only be able to break blocks that they placed on printer mode!`
+* Iteractions blacklist: `Disables player interactions with other entities (frames, armor stands, villagers)` 
 
 # Command
 * /printer on/off : `Enable or disable printer!`
